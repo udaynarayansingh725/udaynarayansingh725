@@ -178,7 +178,7 @@ A database-driven application for managing student information and records.
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=udaynarayansingh725&theme=algolia&no-frame=true&margin-w=10" alt="GitHub Trophies"/>
+  <img src="https://raw.githubusercontent.com/udaynarayansingh725/udaynarayansingh725/main/profile/trophy.svg" width="100%" alt="GitHub Trophies"/>
 </p>
 
 ---
@@ -186,8 +186,10 @@ A database-driven application for managing student information and records.
 ## 📈 Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=udaynarayansingh725&theme=tokyo-night&hide_border=true" alt="Contribution Graph"/>
+  <img src="https://raw.githubusercontent.com/udaynarayansingh725/udaynarayansingh725/output/contributions.svg" width="100%" alt="GitHub Contribution Graph"/>
 </p>
+
+
 
 ---
 
