@@ -1,26 +1,24 @@
 
 <h1 align="center">Hi 👋, I'm Uday Narayan Singh</h1>
 
-<h3 align="center">
-Software Developer | Backend Developer | BCA Student
-</h3>
+<h3 align="center">Software Developer | Backend Developer | BCA Student</h3>
 
 <p align="center">
-Building scalable backend applications, REST APIs, database-driven systems, and real-world software solutions using Python, Java, FastAPI, and SQL.
+  Building backend applications, REST APIs and database-driven software solutions using Python, Java, FastAPI and SQL.
 </p>
 
 <p align="center">
   <a href="https://udaynarayansingh725.github.io/My-portfilo/">
-    <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=web&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
   </a>
   <a href="https://www.linkedin.com/in/uday-narayan-singh-48ab44377/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:udaynarayansingh725@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
   <a href="https://github.com/udaynarayansingh725">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </p>
 
@@ -30,98 +28,106 @@ Building scalable backend applications, REST APIs, database-driven systems, and 
 
 - 🎓 BCA Student passionate about Software Development.
 - 💻 Focused on Backend Development and Software Engineering.
-- 🐍 Experienced in Python, Java, C, and C++ programming.
-- ⚙️ Building backend applications using FastAPI and REST APIs.
-- 🗄️ Working with MySQL, PostgreSQL, and MongoDB.
-- 🔐 Interested in API security, authentication, and database management.
-- 📊 Familiar with Data Analytics and Power BI.
+- 🐍 Programming with Python, Java, C and C++.
+- ⚙️ Developing backend applications using FastAPI and REST APIs.
+- 🗄️ Working with SQL and relational databases.
+- 🔐 Interested in API development, authentication and database management.
+- 📊 Familiar with Power BI and Data Analytics.
 - 🏆 1st Place – Code Quest 2026, SOIT, IMS Noida.
-- 🌱 Continuously improving problem-solving and DSA skills.
-- 🎯 Seeking Software Developer / Backend Developer Internship opportunities.
+- 🌱 Improving problem-solving and Data Structures & Algorithms.
+- 🎯 Looking for Software Developer / Backend Developer opportunities.
 
 ---
 
 ## 💻 Technical Skills
 
-### Programming Languages
-<p>
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js&theme=dark"/>
+### 👨‍💻 Programming Languages
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,js&theme=dark" alt="Programming Languages"/>
 </p>
 
-`Python` `Java` `C` `C++` `JavaScript`
+### ⚙️ Backend Development
 
-### Backend Development
-<p>
-<img src="https://skillicons.dev/icons?i=fastapi,nodejs&theme=dark"/>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=fastapi,nodejs&theme=dark" alt="Backend Technologies"/>
 </p>
 
-`FastAPI` `REST APIs` `Backend Development` `API Integration` `Authentication`
-
-### Databases
 <p>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=dark"/>
+  <img src="https://img.shields.io/badge/REST%20API-02569B?style=flat-square&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/API%20Development-009688?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Backend%20Engineering-333333?style=flat-square"/>
 </p>
 
-`MySQL` `PostgreSQL` `MongoDB` `SQL`
+### 🗄️ Databases
 
-### Software Development Tools
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"/>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=dark" alt="Databases"/>
 </p>
 
-`Git` `GitHub` `VS Code`
+### 🌐 Web Technologies
 
-### Deployment & Infrastructure
-<p>
-<img src="https://skillicons.dev/icons?i=docker&theme=dark"/>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css&theme=dark" alt="Web Technologies"/>
 </p>
 
-`Docker` `Render` `Deployment`
+### 🛠️ Development Tools
 
-### Frontend Fundamentals
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Development Tools"/>
+</p>
 
-`HTML5` `CSS3` `JavaScript`
+### ☁️ Deployment & Infrastructure
 
-### Data Analytics
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=docker&theme=dark" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black" alt="Render"/>
+</p>
 
-`Power BI` `Microsoft Excel` `Data Analysis`
+### 📊 Data Analytics
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/>
+  <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel"/>
+</p>
 
 ---
 
 ## 🛠️ Featured Projects
 
 ### 1. AetherGuard AI (formerly ThreatLens AI)
-AI-powered claim verification and AI-generated content detection platform.
 
-- Backend development using Python and FastAPI.
+AI-powered claim verification and AI-generated content detection engine.
+
 - Claim verification using web-based information sources.
 - AI-generated content detection.
+- Python and FastAPI backend.
 - API-driven application architecture.
 
-🔗 [View Project on GitHub](https://github.com/udaynarayansingh725)
+🔗 [GitHub Repository](https://github.com/udaynarayansingh725)
 
 ### 2. AI-Based Student Career Guidance System
 
-An AI-powered platform designed to assist students with career guidance and recommendations.
+An AI-powered platform designed to help students explore career opportunities and receive career recommendations.
 
-🔗 [View Project on GitHub](https://github.com/udaynarayansingh725/AI-Based-Student-Career-Guidance-System)
+🔗 [GitHub Repository](https://github.com/udaynarayansingh725/AI-Based-Student-Career-Guidance-System)
 
 ### 3. Student Management System
 
-A software application focused on managing student-related information and records.
+A database-driven application for managing student information and records.
 
-🔗 [Explore My GitHub Repositories](https://github.com/udaynarayansingh725?tab=repositories)
+🔗 [Explore Repositories](https://github.com/udaynarayansingh725?tab=repositories)
 
 ---
 
 ## 📚 Currently Learning
 
-- Advanced Python & Java Programming
-- Data Structures and Algorithms
-- Advanced Backend Development
-- FastAPI & REST API Architecture
+- Advanced Python and Java
+- Data Structures & Algorithms
+- Backend Development
+- FastAPI and REST API Design
+- SQL and PostgreSQL
 - Database Design and Optimization
-- PostgreSQL & SQL
 - Software Engineering Principles
 
 ---
@@ -148,10 +154,10 @@ A software application focused on managing student-related information and recor
 ## 🤝 Open to Collaborate
 
 - Backend Development Projects
-- Python & Java Applications
+- Python and Java Applications
 - REST API Development
 - Database-Driven Applications
-- Software Development Projects
+- Software Engineering Projects
 - Open Source Contributions
 
 ---
@@ -159,12 +165,12 @@ A software application focused on managing student-related information and recor
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=udaynarayansingh725&show_icons=true&theme=tokyonight&hide_border=true"/>
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=udaynarayansingh725&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=udaynarayansingh725&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=udaynarayansingh725&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=udaynarayansingh725&theme=tokyonight&hide_border=true"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=udaynarayansingh725&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </p>
 
 ---
@@ -172,7 +178,7 @@ A software application focused on managing student-related information and recor
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=udaynarayansingh725&theme=algolia&no-frame=true"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=udaynarayansingh725&theme=algolia&no-frame=true&margin-w=10" alt="GitHub Trophies"/>
 </p>
 
 ---
@@ -180,20 +186,20 @@ A software application focused on managing student-related information and recor
 ## 📈 Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=udaynarayansingh725&theme=tokyo-night"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=udaynarayansingh725&theme=tokyo-night&hide_border=true" alt="Contribution Graph"/>
 </p>
 
 ---
 
 ## 📫 Connect With Me
 
-- 💼 LinkedIn: https://www.linkedin.com/in/uday-narayan-singh-48ab44377/
-- 🌐 Portfolio: https://udaynarayansingh725.github.io/My-portfilo/
-- 📧 Email: udaynarayansingh725@gmail.com
-- 🖥️ GitHub: https://github.com/udaynarayansingh725
-
----
+<p align="center">
+  <a href="https://www.linkedin.com/in/uday-narayan-singh-48ab44377/">LinkedIn</a> •
+  <a href="https://github.com/udaynarayansingh725">GitHub</a> •
+  <a href="https://udaynarayansingh725.github.io/My-portfilo/">Portfolio</a> •
+  <a href="mailto:udaynarayansingh725@gmail.com">Email</a>
+</p>
 
 <p align="center">
-  <i>"Building solutions through code, one project at a time. 🚀"</i>
+  <i>"Code. Build. Innovate. Repeat. 🚀"</i>
 </p>
